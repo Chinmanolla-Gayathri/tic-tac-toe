@@ -1,0 +1,51 @@
+
+#win{
+    font-size: 3em;
+    text-decoration: none;
+}
+#players{
+    font-size: 25px;
+    text-align: center;
+}
+h1{
+    text-align: center;
+    text-decoration: underline;
+}
+body{
+    background-color: beige;}
+.butcon{
+    padding:5px;
+    border:2em solid  rgb(198, 198, 143) ;
+    display: grid;
+    width:400px;
+    height:400px;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 5px;
+    background-color: rgb(198, 198, 143);
+}
+button{
+    border:.5em solid  rgb(198, 198, 143);
+    background-color: bisque;
+    border-radius: 2px;
+    font-size: 1.5em;
+    color:black;
+}
+button:hover{
+    background-color: beige;
+    cursor: pointer;
+}
+#pi{
+    background-color: blanchedalmond;
+    font-size: larger;
+    border: solid blanchedalmond;
+    padding:none;
+}
+#pii{
+    background-color: rgb(83, 64, 35);
+    font-size: larger;
+    border: solid rgb(83, 64, 35);
+    padding:none;
+
+}
+
+
